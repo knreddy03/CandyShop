@@ -2,7 +2,7 @@
 from fastapi import FastAPI, Query, File, UploadFile, Path, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse, Response,  FileResponse
-from mongoManager import MongoManager
+from mongo_manager import MongoManager
 from pydantic import BaseModel
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError  

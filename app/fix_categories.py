@@ -3,7 +3,7 @@ import json
 from rich import print
 
 
-files = glob.glob("categoryJson/*.json")
+files = glob.glob("category_data/*.json")
 
 i = 0
 for file in files:

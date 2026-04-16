@@ -3,7 +3,7 @@ This file opens up the folder categoryJson and processes each json file
 adding the category name to each candy document and posting it to mongodb
 """
 
-from mongoManager import MongoManager
+from mongo_manager import MongoManager
 import json
 import glob
 from rich import print
@@ -81,11 +81,11 @@ def load(**kwargs):
 
 
 if __name__ == "__main__":
-
+    # replace with your own values
     kwargs = {
-        "username": "knreddy",
-        "password": "HappyBirthday",
-        "db": "candy_store",
+        "username": "user_name", 
+        "password": "password", 
+        "db": "candy_store", 
         "collection1": "candies",
         "collection2": "categories",
     }
