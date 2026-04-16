@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 # CandyShop
-=======
 # 🍬 Candy Shop – Full-Stack E-Commerce Platform
 
 A full-stack application designed to simulate a real-world e-commerce system, featuring a **FastAPI backend**, **MongoDB database**, and a modern **React-based frontend**.
@@ -197,4 +195,3 @@ Interactive Swagger UI provides full API exploration.
 Backend-focused engineer with experience in building scalable APIs, data pipelines, and distributed systems using Python.
 
 ---
->>>>>>> ee227dd (Initial commit - CandyShop full-stack project)
